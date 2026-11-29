@@ -3,8 +3,8 @@ proxies:
     type: "wireguard"
     server: "ae1.vpnjantit.com"
     port: 1024
-    ip: "192.168.6.154"
-    private-key: "cIK+4Xa02E5Qrvah4IvYg0LEC/TbccAOD1T4HGeNklY="
+    ip: "192.168.6.100"
+    private-key: "0FanW3Sq+eTbVMYVWmTp82Vf7cx2IvvraKATa/iuw00="
     public-key: "3GNyI2xtm6UcQq+GNVqMq6ulokySRGGSng+UNzW+whM="
     allowed-ips:
       - "0.0.0.0/0"
@@ -31,8 +31,8 @@ proxies:
     type: "wireguard"
     server: "ar1.vpnjantit.com"
     port: 1024
-    ip: "192.168.6.97"
-    private-key: "oGAr1kEPBoZlMZImCzuNoZyAg4MtFMmTOZ4N4LgYR0Y="
+    ip: "192.168.6.203"
+    private-key: "kJ0v1o1Z6DFgwdGbb3j5hqRvPvtHToHDptacDHOrSEo="
     public-key: "iXn11e1s79Icx67JvL2TVHHIlYYJ4nL8aZL/PnaVEzs="
     allowed-ips:
       - "0.0.0.0/0"
@@ -59,9 +59,8 @@ proxies:
     type: "wireguard"
     server: "at1.vpnjantit.com"
     port: 1024
-    dialer-proxy: Cloudflare WARP
-    ip: "192.168.6.136"
-    private-key: "ODlQ3hb3MLdZrTBMWfuU+lXEQjvcaDdA8+8B4F8BHVk="
+    ip: "192.168.6.183"
+    private-key: "mNvkTHrEZZ8uEOtsaD5SNPbF+S/8X6asoZhkUpAp01c="
     public-key: "1Y8teLO5VO+OE0NBpONCe4Xs4TV4JChrYiPhA9Jmoj8="
     allowed-ips:
       - "0.0.0.0/0"
@@ -84,14 +83,13 @@ proxies:
       h3: 3
       h4: 4
       i1: "<b 0xcc00000001013b000040578b88c056d6e1b6d5b5da67ae9d459755417e9f016054cfe40652c0eb1e7ad4c255da><r 53>"
-  - name: "🇧🇪 BE1 Belgium"
+  - name: "🇧🇪 BE2 Belgium"
     type: "wireguard"
-    server: "be1.vpnjantit.com"
+    server: "be2.vpnjantit.com"
     port: 1024
-    dialer-proxy: Cloudflare WARP
-    ip: "192.168.6.189"
-    private-key: "yLVWdByVsnx1KGkDh6Wbd9fOXDKoEr2yzVPqNSpcnXA="
-    public-key: "cKLJBM2MuGrQncUVwnDd32Sqk4nGnoZhJ71MIMrFc2g="
+    ip: "192.168.6.213"
+    private-key: "SB1agRu7v0SE3RGaKELFX5kxOrjKOc4yPEegEPfOwnE="
+    public-key: "VTSwfrb1Q64IvI1TkOjyqn+fCGXmcT7MqgLqVLC5eF4="
     allowed-ips:
       - "0.0.0.0/0"
       - "::/0"
@@ -117,8 +115,8 @@ proxies:
     type: "wireguard"
     server: "bg2.vpnjantit.com"
     port: 1024
-    ip: "192.168.6.173"
-    private-key: "KL47SOODnXncqEJGpyiIQYVZbYhIwuGbu38g4yLFCXc="
+    ip: "192.168.6.172"
+    private-key: "+KiN74DJGtZ3mhgbbHcfaT2/7EMU0JojJzfE/9OzNXM="
     public-key: "+uTyPtYzjKDNhdd4rJelkov1/trstqyZFFmw/DEzShM="
     allowed-ips:
       - "0.0.0.0/0"
@@ -145,8 +143,8 @@ proxies:
     type: "wireguard"
     server: "br3.vpnjantit.com"
     port: 51820
-    ip: "192.168.6.130"
-    private-key: "qKNflyXwiJv0aAwUtsQ2STEgg0dw2eTmlfgYtLFoNWo="
+    ip: "192.168.6.235"
+    private-key: "yHF5k99qSNEImOKVZMPw3cKVW9o2w3pKMdcAIixyrX4="
     public-key: "SG39uusOxmdF4pI/f+FxfetK8HHmyfLsiGJRIGetFQs="
     allowed-ips:
       - "0.0.0.0/0"
@@ -173,9 +171,8 @@ proxies:
     type: "wireguard"
     server: "ca1.vpnjantit.com"
     port: 1024
-    dialer-proxy: Cloudflare WARP
-    ip: "192.168.6.102"
-    private-key: "MBUvK/YZy2bEXR3Td8PFZ2qc9roCUthE68f5QfEIDEw="
+    ip: "192.168.6.134"
+    private-key: "qFnCRiOyqVWpXBLMRXwQdyHDJhCOQyQfbqcoucqhQls="
     public-key: "EA6LNu4SWrCWp5XzbPNNBwRmabb2m0trfjtvcIHdEnQ="
     allowed-ips:
       - "0.0.0.0/0"
@@ -202,9 +199,8 @@ proxies:
     type: "wireguard"
     server: "cl1.vpnjantit.com"
     port: 1024
-    dialer-proxy: Cloudflare WARP
-    ip: "192.168.6.198"
-    private-key: "qLYLPy6yT6dzzuScdUQJ3+XMJqNBEBZoIKRwk0tFqn4="
+    ip: "192.168.6.164"
+    private-key: "qIAeOG5AuvVfLhqxzoZuH23G1fo2/7/OZB/gsUtSLWc="
     public-key: "EsPO+q2MH03MPNp7Hu0qJ58UzKEOKiS5w4IhdXg9gRg="
     allowed-ips:
       - "0.0.0.0/0"
@@ -231,9 +227,8 @@ proxies:
     type: "wireguard"
     server: "cz2.vpnjantit.com"
     port: 1024
-    dialer-proxy: Cloudflare WARP
-    ip: "192.168.6.84"
-    private-key: "IIAYjdU+WRWgPYOuYPLIzj7pNndSz4d78Xdy5pTWS30="
+    ip: "192.168.6.121"
+    private-key: "4OxIV+b8M9qh/K2NPbyaE7ek2jDOe7XmdmytP3YUXU8="
     public-key: "aMMk1dyubcXvxyypF6o4LKUkw2b1QyY6lMEC8jTi4lQ="
     allowed-ips:
       - "0.0.0.0/0"
@@ -260,9 +255,8 @@ proxies:
     type: "wireguard"
     server: "cz3.vpnjantit.com"
     port: 1024
-    dialer-proxy: Cloudflare WARP
-    ip: "192.168.6.209"
-    private-key: "0AcE1UrwNUxkBVakbkKlwnMIW+6M4b62q5UgtXwiZXg="
+    ip: "192.168.6.42"
+    private-key: "uD30Me599ct02NJ6M2alxXtVVptBLYImbPx7lBi6FUY="
     public-key: "cDDEM+QcWIxHhrGDJm8baUaQUne+7LCtOEVA3XpZpW4="
     allowed-ips:
       - "0.0.0.0/0"
@@ -289,8 +283,8 @@ proxies:
     type: "wireguard"
     server: "dk1.vpnjantit.com"
     port: 1024
-    ip: "192.168.6.204"
-    private-key: "SK6TMnufCysg/5T/SnNeu/RM2baq0WzDXXfPn21jmkE="
+    ip: "192.168.6.113"
+    private-key: "aI5OoeFWKo+lhvsdOwSZacYAyPn31+FN+T8qFh/Ja18="
     public-key: "pjpKQNaL4Io4WaYwtgWuTSgOZr5xMGRWukycR/AvcHU="
     allowed-ips:
       - "0.0.0.0/0"
@@ -317,8 +311,8 @@ proxies:
     type: "wireguard"
     server: "ee1.vpnjantit.com"
     port: 1024
-    ip: "192.168.6.90"
-    private-key: "SNF52cCICL+VMQSrnKkQC01DLOjeJ9+cjuDDJok/uGg="
+    ip: "192.168.6.189"
+    private-key: "WLp78nPslECvKCSDEtteYenjsD005b2VdpQZqgg5hVM="
     public-key: "FeveuhtZzyHHrza13sIMnsywtRYXZpMDTCnQ1NXbsA8="
     allowed-ips:
       - "0.0.0.0/0"
@@ -345,8 +339,8 @@ proxies:
     type: "wireguard"
     server: "ee2.vpnjantit.com"
     port: 1024
-    ip: "192.168.6.253"
-    private-key: "8BkolUXZX0F7UM6AxzjTCL0reFe8xjgCfjD60u9vMWg="
+    ip: "192.168.6.124"
+    private-key: "uBjPHR6vQzWjLFQKHF4+PM7ZJxKpxvGtu5USLZknSX8="
     public-key: "LGV/MEIgFIz7vGcub5kN70N1+tMoIWhPINuKwVRiti0="
     allowed-ips:
       - "0.0.0.0/0"
@@ -373,8 +367,8 @@ proxies:
     type: "wireguard"
     server: "fi1.vpnjantit.com"
     port: 1024
-    ip: "192.168.6.68"
-    private-key: "OII6HG+YeGEVbH+YJm9s0qU0z62VMHva7CnJde+uXHc="
+    ip: "192.168.6.35"
+    private-key: "iOe6nUKO+IU65PtjU+djcEwp8joWMvpcc256f8vs0Xo="
     public-key: "sF1tjG806mVtK8/56oE5lo66ewXiIIMSiLLC9Kg7D3w="
     allowed-ips:
       - "0.0.0.0/0"
@@ -401,15 +395,15 @@ proxies:
     type: "wireguard"
     server: "fi2.vpnjantit.com"
     port: 1024
-    ip: "192.168.6.206"
-    private-key: "6HPX/xXGxkquAlleDSvNdRP9u75K7mM8dnEkwLImtlg="
+    ip: "192.168.6.109"
+    private-key: "CI6pU3ptSSRRkyonLjTAyf/D9ioRx/JMEyk8E9cS20Q="
     public-key: "rhCdRqMu8xO/Wyb8OeGltY+wqAvbAWh9hUkmy7nQzQs="
     allowed-ips:
       - "0.0.0.0/0"
       - "::/0"
     dns:
       - "1.1.1.1"
-      - "8.8.8.8"
+      - "1.0.0.1"
     remote-dns-resolve: true
     persistent-keepalive: 25
     mtu: 1420
@@ -429,8 +423,8 @@ proxies:
     type: "wireguard"
     server: "fr1.vpnjantit.com"
     port: 1024
-    ip: "192.168.6.164"
-    private-key: "2D5QKFbvM0ex5t5rZiVdUvh8Hm8FC+0GPAMBONSjllU="
+    ip: "192.168.6.210"
+    private-key: "oIQQ5HR4U1CQDTzpSdTIkqWsqSL2oYNy0lLxp5SGp0c="
     public-key: "6124WN5oWEsHPg3SkbEH/FjjdsadpPgvbf2vhgWm7Qc="
     allowed-ips:
       - "0.0.0.0/0"
@@ -457,8 +451,8 @@ proxies:
     type: "wireguard"
     server: "gc1.vpnjantit.com"
     port: 1024
-    ip: "192.168.6.52"
-    private-key: "8PnlqklwzsgbRM0ZwDkthi5bWPnYqeMR2A0cK1fOI0U="
+    ip: "192.168.6.97"
+    private-key: "AFp27r3G5RmuoJ3bYjnHAicKcXRfUwSIVU0apJSW51g="
     public-key: "l8mkun7y+kD7qF2/FfBdSkshTRzwsrQ0dB7BO0fG5A0="
     allowed-ips:
       - "0.0.0.0/0"
@@ -485,8 +479,8 @@ proxies:
     type: "wireguard"
     server: "gr1.vpnjantit.com"
     port: 1024
-    ip: "192.168.6.214"
-    private-key: "IJwzCaiRqTwGjq8O1bfvsywphia96fO9Oik/T7Bssnk="
+    ip: "192.168.6.170"
+    private-key: "2HiS+VdOwlmA2TZAHtTtTr8PWjegMQScsykxfXlaYHk="
     public-key: "njXho7lcYc5Q4InilDYn+pzpDSD/zY0BeaBa64zDIWo="
     allowed-ips:
       - "0.0.0.0/0"
@@ -513,8 +507,8 @@ proxies:
     type: "wireguard"
     server: "hk1.vpnjantit.com"
     port: 1024
-    ip: "192.168.6.186"
-    private-key: "YA8Rh/J39pE0awOGmE12GSLTPtT8ESz7jiDXTdg0xEs="
+    ip: "192.168.6.224"
+    private-key: "2Ekl8NJdYoM7rQTKDSPvU1kHZ3RNZFumsUSfiKHcGXQ="
     public-key: "Q8c8F4MGGpLUeQ0YIUhYsxh+QVU68stU96k7BjgJ+RY="
     allowed-ips:
       - "0.0.0.0/0"
@@ -541,8 +535,8 @@ proxies:
     type: "wireguard"
     server: "hu1.vpnjantit.com"
     port: 1024
-    ip: "192.168.6.222"
-    private-key: "iPcLHRNN4JHP43WYYQd5Y1jX+VEwjKcCxqU3YyLRQ3o="
+    ip: "192.168.6.250"
+    private-key: "mLL+9XOXf1gyWI9OYNszeoHd5ST7T34CkCbOpWXp9UI="
     public-key: "GljL00ouvuyBCvJ9ou6/4wN1bYEk2ooEAEUROIHMbwk="
     allowed-ips:
       - "0.0.0.0/0"
@@ -569,8 +563,8 @@ proxies:
     type: "wireguard"
     server: "ie1.vpnjantit.com"
     port: 1024
-    ip: "192.168.6.240"
-    private-key: "kJVcDP0cWfjrXtCuHCgbHPh93u4WnNu40pErSk8pnWY="
+    ip: "192.168.6.207"
+    private-key: "0P8TnVNpFpXoSSId3UHizIa217jy4Rb7hiKtukEdi1M="
     public-key: "20uxfqUf9yt1EbFCO2Dj/xIpAaM4Oo9p1sUaavcTcnk="
     allowed-ips:
       - "0.0.0.0/0"
@@ -597,8 +591,8 @@ proxies:
     type: "wireguard"
     server: "in1.vpnjantit.com"
     port: 1024
-    ip: "192.168.6.58"
-    private-key: "kCqfpCbqLjjrPbFpQqFUtDj9nNCSOembVliDt2Bx9WI="
+    ip: "192.168.6.112"
+    private-key: "ENpOifPGi1ED9B90QcxJ8/QecWGBgLALBJcLsTGwiWg="
     public-key: "k25I54gmB5jvQwRjYhl7qmAowsOi9rM0+LploK2CH1Y="
     allowed-ips:
       - "0.0.0.0/0"
@@ -625,9 +619,8 @@ proxies:
     type: "wireguard"
     server: "indo.vpnjantit.com"
     port: 1024
-    dialer-proxy: Cloudflare WARP
-    ip: "192.168.6.102"
-    private-key: "+CKWu9Im8Fg2aMd1luQo22HFD533ZFl8MGfAXSuddU8="
+    ip: "192.168.6.81"
+    private-key: "mBjYzN/b36zGNVHk1Mr+pFeru2nupbMoL/nEDdRXK0E="
     public-key: "kWmgJyZjlTN/oLDtp9YOt99ZNUoDDXZpBtr0usR5yho="
     allowed-ips:
       - "0.0.0.0/0"
@@ -654,9 +647,8 @@ proxies:
     type: "wireguard"
     server: "it1.vpnjantit.com"
     port: 1024
-    dialer-proxy: Cloudflare WARP
-    ip: "192.168.6.178"
-    private-key: "uKlwUrMropXx0DkzjRqv2zPf6u04jj30RlGRILeUhWE="
+    ip: "192.168.6.112"
+    private-key: "OKN5Tz5gfGDgLWL+sp1gBrh/IySlBZqwejy7ay0vpWY="
     public-key: "pL3Fr8PmcMfjEgw2ZpOmQLr/G9X4m2EDzBE1o7BEpUA="
     allowed-ips:
       - "0.0.0.0/0"
@@ -683,9 +675,8 @@ proxies:
     type: "wireguard"
     server: "jp2.vpnjantit.com"
     port: 1024
-    dialer-proxy: Cloudflare WARP
-    ip: "192.168.6.101"
-    private-key: "gCdlNMo3DoW7e9KLVSt1OZUGgvNzVD3S6/SfBAAb4EE="
+    ip: "192.168.6.122"
+    private-key: "cLLhPWAgTHfGRQolKISyyHzFLlDZyCZHiksy5QpDPGs="
     public-key: "dTabWXo0B07A5rXnbyW3AiY/SlfZy8JCKwhf3ZoYjx0="
     allowed-ips:
       - "0.0.0.0/0"
@@ -712,9 +703,8 @@ proxies:
     type: "wireguard"
     server: "kr2.vpnjantit.com"
     port: 1024
-    dialer-proxy: Cloudflare WARP
-    ip: "192.168.6.28"
-    private-key: "GEvPODVIFQbpcW+J6/qA8ZqL16eO6W9rqiIWzJNjpnM="
+    ip: "192.168.6.41"
+    private-key: "MDAe1dUrXMUMvQVBKtMp88P/h89mDTjJvvZesdmwHG8="
     public-key: "asC7OwtChumH+HM/pt5gOpIKn2vtAj+vuwP3/QW4yg4="
     allowed-ips:
       - "0.0.0.0/0"
@@ -741,8 +731,8 @@ proxies:
     type: "wireguard"
     server: "lt1.vpnjantit.com"
     port: 1024
-    ip: "192.168.6.176"
-    private-key: "SOVHzppZDN+mX85d3zJ4iVgoKQ9Cwsn+MzYjxcTFHHI="
+    ip: "192.168.6.22"
+    private-key: "aBAhAmClrlf5IqGaw5qSidsHT8kaQSVh3rcxYeAd+Wg="
     public-key: "az4RIH8N9ct0CHhOLJB4rU8iMOnlPxTNh2zPGn3tGx8="
     allowed-ips:
       - "0.0.0.0/0"
@@ -769,8 +759,8 @@ proxies:
     type: "wireguard"
     server: "lu1.vpnjantit.com"
     port: 1024
-    ip: "192.168.6.189"
-    private-key: "2IcZkrkFC55ZfkuywHKng5VXj+A2+iHGA7PBYurhCmE="
+    ip: "192.168.6.242"
+    private-key: "UL1hVgd5wTNdo8a88mODm6NcWLlbG9pq2vEAxCY/AG8="
     public-key: "Nluf3pAXD0V+sWsFSBdVorF73886ihe9Oaz9wAL74ik="
     allowed-ips:
       - "0.0.0.0/0"
@@ -797,8 +787,8 @@ proxies:
     type: "wireguard"
     server: "lv1.vpnjantit.com"
     port: 1024
-    ip: "192.168.6.163"
-    private-key: "0BOyq4HK9u6jHIjZMXvoMcSgb/Em9sfu3qdEX2X/m0U="
+    ip: "192.168.6.142"
+    private-key: "WHXU2EsxadWW7VWL8q8Z6jJSyU3nXeSbYL51bI1MKlg="
     public-key: "OxuczEDPtabvj+hACzXuUpvRIs0IVWyrHzT4j0qcHj8="
     allowed-ips:
       - "0.0.0.0/0"
@@ -825,9 +815,8 @@ proxies:
     type: "wireguard"
     server: "md1.vpnjantit.com"
     port: 1024
-    dialer-proxy: Cloudflare WARP
-    ip: "192.168.6.177"
-    private-key: "gHbhh5Skw3hngT9I1Sc43MLvF06Uowi5HkorMJU5TnA="
+    ip: "192.168.6.84"
+    private-key: "cOPtPIXBDbOHCN6aXjKpBc9Ly5ySjur4zH8B7rmF9m0="
     public-key: "3ynxUwnrow7W66ijf+bsip4bvQxI9lfC0h/S5fJCrgs="
     allowed-ips:
       - "0.0.0.0/0"
@@ -854,8 +843,8 @@ proxies:
     type: "wireguard"
     server: "mx1.vpnjantit.com"
     port: 51820
-    ip: "192.168.6.186"
-    private-key: "ANv3qjtluKn/KmCvpYxu8sCx4Pu3nGMSuEdJ0b7npGs="
+    ip: "192.168.6.60"
+    private-key: "CPTvoooBrPGt+SANfNTuBkXBh5gg0gAOlkWj6xX3W0w="
     public-key: "Y8GB4wjM2+7xpXlb86mgo8BJalzSR83HQLA3r2E/aAI="
     allowed-ips:
       - "0.0.0.0/0"
@@ -882,8 +871,8 @@ proxies:
     type: "wireguard"
     server: "my2.vpnjantit.com"
     port: 1024
-    ip: "192.168.6.226"
-    private-key: "KO7vZO4PO79fll4zxSHry1pWG+MeQNGMO4OgZ7nOz08="
+    ip: "192.168.6.253"
+    private-key: "WLdeCP1DIWJWlXR2GgQjsdt0A7DaOM0I2F5bVcEBvXY="
     public-key: "+LKYIhY0kvGDJYb48sS5t7LaupZdftFA9ZvXO/0FUGA="
     allowed-ips:
       - "0.0.0.0/0"
@@ -910,9 +899,8 @@ proxies:
     type: "wireguard"
     server: "nl1.vpnjantit.com"
     port: 1024
-    dialer-proxy: Cloudflare WARP
-    ip: "192.168.6.52"
-    private-key: "CMWhOga9KEi3u+EHomBY9vDPSRrjSbBQ61sSQCsWMGI="
+    ip: "192.168.6.134"
+    private-key: "qKOfC/y2mNHkue/hC/PWZkPLoyM3Eg8T6YuXa/Eny0E="
     public-key: "yjd8Ix+3ostgtoVuKb29BGhZClXL24dWR4CKeLXg6WA="
     allowed-ips:
       - "0.0.0.0/0"
@@ -935,13 +923,13 @@ proxies:
       h3: 3
       h4: 4
       i1: "<b 0xcc00000001013b000040578b88c056d6e1b6d5b5da67ae9d459755417e9f016054cfe40652c0eb1e7ad4c255da><r 53>"
-  - name: "🇵🇭 PH1 Philippines"
+  - name: "🇵🇭 PH5 Philippines"
     type: "wireguard"
-    server: "ph1.vpnjantit.com"
+    server: "ph5.vpnjantit.com"
     port: 1024
-    ip: "192.168.6.103"
-    private-key: "GK3MgwLLP1ilA2Qpq0vDMHOP97Mwubpj6/Tra6qiulU="
-    public-key: "PZfjXnRAHyA3ZmCR3p+BilO3+lDZOG48m4DHMyVMWwU="
+    ip: "192.168.6.232"
+    private-key: "mNQkQqyOuNVaVD3aXPpX6igo1O8o3B6oRq8C4y1NAHk="
+    public-key: "fWXYUE8jRT8+C2yWHHLb3Nhc4ywOWKfKE/98UaDyWlY="
     allowed-ips:
       - "0.0.0.0/0"
       - "::/0"
@@ -967,8 +955,8 @@ proxies:
     type: "wireguard"
     server: "pl1.vpnjantit.com"
     port: 1024
-    ip: "192.168.6.136"
-    private-key: "COqfwqldBFxN0P77HhBX4awRSjOV5/NaxC7uOGDJwl0="
+    ip: "192.168.6.127"
+    private-key: "8BHCL9clM7rx0py1fUSmKRgBy7vqn3ys7g2H1KZ4BXw="
     public-key: "qqnzL/uVeFWvwKOWkmV4BbKcWiVIbkssDurkvVPWazU="
     allowed-ips:
       - "0.0.0.0/0"
@@ -993,11 +981,10 @@ proxies:
       i1: "<b 0xcc00000001013b000040578b88c056d6e1b6d5b5da67ae9d459755417e9f016054cfe40652c0eb1e7ad4c255da><r 53>"
   - name: "🇵🇹 PT1 Portugal"
     type: "wireguard"
-    dialer-proxy: Cloudflare WARP
     server: "pt1.vpnjantit.com"
     port: 1024
-    ip: "192.168.6.152"
-    private-key: "aBVzJRxBG0G2QBnNBdoXqCkFI2mbWkTEg2VCzmRsAHs="
+    ip: "192.168.6.112"
+    private-key: "CMDKjgCiy2EpximjAKwYTYyqMym7q/bpzwW1zAQuoGU="
     public-key: "bRlmdNfjTVQSHDON4OQEg9dHaKW2bLXVHOxc88Fd+kM="
     allowed-ips:
       - "0.0.0.0/0"
@@ -1024,8 +1011,8 @@ proxies:
     type: "wireguard"
     server: "ro1.vpnjantit.com"
     port: 1024
-    ip: "192.168.6.219"
-    private-key: "gPtYNbUNnSklcYFu6CSkzKK0tWKXQPfcCHlohD0CaW0="
+    ip: "192.168.6.48"
+    private-key: "YFBvpyjxh8tf7mfTnOqTVCbpWO/fTQyZDYPCO6pbDGg="
     public-key: "m6dGRUgrXx3RRHqjxhJp8JigYXJ8o02LIxqUFQBheWo="
     allowed-ips:
       - "0.0.0.0/0"
@@ -1052,8 +1039,8 @@ proxies:
     type: "wireguard"
     server: "ru1.vpnjantit.com"
     port: 1024
-    ip: "192.168.6.170"
-    private-key: "SPeZW37V1PnErON6rwxiyCeE8UlF+NN13A00A125OU0="
+    ip: "192.168.6.231"
+    private-key: "MFTnd21lAdhR2zxKFDt/Z7mRUQ/BPxwJuIALOM37DUc="
     public-key: "tk70sr7d0KSvJQjRzt2C5sngYINx3jIuP0KO25mO0WA="
     allowed-ips:
       - "0.0.0.0/0"
@@ -1080,9 +1067,8 @@ proxies:
     type: "wireguard"
     server: "se1.vpnjantit.com"
     port: 1024
-    dialer-proxy: Cloudflare WARP 
-    ip: "192.168.6.140"
-    private-key: "SFpBW+oAlxt2ATBP4CXIC2d6VNQkZBOOJFhvZsyFIVU="
+    ip: "192.168.6.171"
+    private-key: "EMnux9CZteYVGI/PEXEJOEmzXwc/osV56uN8T1FlAlw="
     public-key: "MTgdWRt9dr+4YT6DSl0Z6+YBdY0S3nbKoLSSw5uGahs="
     allowed-ips:
       - "0.0.0.0/0"
@@ -1109,9 +1095,8 @@ proxies:
     type: "wireguard"
     server: "se2.vpnjantit.com"
     port: 1024
-    dialer-proxy: Cloudflare WARP 
-    ip: "192.168.6.226"
-    private-key: "AAo4AGNDHJioITDV1NGVvElZd8tgoUZF1viMLiAo62c="
+    ip: "192.168.6.101"
+    private-key: "AHpHmCILQKTE9YKY541yzPof16+mOCYVxXk4FKRhhHw="
     public-key: "WHDJ0JEVhQAzzzyEYZ7igs1MW2ypjwJ7YmjbEdjutiY="
     allowed-ips:
       - "0.0.0.0/0"
@@ -1138,8 +1123,8 @@ proxies:
     type: "wireguard"
     server: "sg1.vpnjantit.com"
     port: 1024
-    ip: "192.168.6.159"
-    private-key: "8JyOGfEG8KE765nog1nU/H978X3emUq1sANVsZI0fl0="
+    ip: "192.168.6.41"
+    private-key: "oHYkg5aMOhPCxIWP8KWkbeEytNmKTisQ/f8mLAoaXFA="
     public-key: "VzT2lFfjaWbn+zLzYgTLve0VjuZY0cQhG0fKLkLkeHA="
     allowed-ips:
       - "0.0.0.0/0"
@@ -1166,9 +1151,8 @@ proxies:
     type: "wireguard"
     server: "sk1.vpnjantit.com"
     port: 1024
-    dialer-proxy: Cloudflare WARP
-    ip: "192.168.6.41"
-    private-key: "OGsTlBQYostLO52JfhN9NcKIuZu52OEPfhd8KEWE1Ug="
+    ip: "192.168.6.224"
+    private-key: "gDOoX1hecWOmEfAgVNWIIM/rkTFE9RU4hjKdhR4gGE0="
     public-key: "otKewgDwf83F52aFRsQstbYJYDEitaCe5NDtJIhf3ns="
     allowed-ips:
       - "0.0.0.0/0"
@@ -1195,9 +1179,8 @@ proxies:
     type: "wireguard"
     server: "sp1.vpnjantit.com"
     port: 1024
-    dialer-proxy: Cloudflare WARP
-    ip: "192.168.6.69"
-    private-key: "AMBjEZS85wPCs9oVmU05oGB4t6ulnt3Gaor4E6/h2Xc="
+    ip: "192.168.6.77"
+    private-key: "sNCNxy+MOEndEw8zTLbAbCIOiZjIK6d5EL06hUyVD00="
     public-key: "JxM7PXd9enrItE6G/TxwSSu+PbUDI90MeTF9+Thkoj8="
     allowed-ips:
       - "0.0.0.0/0"
@@ -1224,8 +1207,8 @@ proxies:
     type: "wireguard"
     server: "sz1.vpnjantit.com"
     port: 1024
-    ip: "192.168.6.159"
-    private-key: "QDpyvfsGK99E8cn3OfKAEhn7mdSyHhavHtQLQSuVZX4="
+    ip: "192.168.6.50"
+    private-key: "iHrWtnmoMtgpUkmxMuhZXvElw0O/+Hyov3KJAttEKlE="
     public-key: "H+brbZg2amUGEWnY6DPP1k8+bjoq1Da/rTycHnbhIX4="
     allowed-ips:
       - "0.0.0.0/0"
@@ -1252,8 +1235,8 @@ proxies:
     type: "wireguard"
     server: "th1.vpnjantit.com"
     port: 1024
-    ip: "192.168.6.55"
-    private-key: "6CwbH2xg78Wr2D0Ff0+/R1HHIXTfuPN5UnL3xhk2vVg="
+    ip: "192.168.6.232"
+    private-key: "gAENsX7nFMprG56QF6VJIcRj5SOiL1vBGToodzYq3Vw="
     public-key: "I0/4RYHwh/3d0tC6mDcrEDq1jk20S6iVeNdGXzImDVU="
     allowed-ips:
       - "0.0.0.0/0"
@@ -1278,11 +1261,10 @@ proxies:
       i1: "<b 0xcc00000001013b000040578b88c056d6e1b6d5b5da67ae9d459755417e9f016054cfe40652c0eb1e7ad4c255da><r 53>"
   - name: "🇹🇷 TR1 Turkey"
     type: "wireguard"
-    dialer-proxy: Cloudflare WARP
     server: "tr1.vpnjantit.com"
     port: 1024
-    ip: "192.168.6.99"
-    private-key: "QIlj+i/tF74R+XIfqgqimGzMhWQ6a9PaZO4ETuVDGEE="
+    ip: "192.168.6.40"
+    private-key: "eGO9ROqEjc2ggWPx1N5l3m36W2XjpKUkU2+BJ4uhfmU="
     public-key: "BRc6g8NwVRput4d0ojbNIKUuGibomTxLDXH/ZWjyWiU="
     allowed-ips:
       - "0.0.0.0/0"
@@ -1309,8 +1291,8 @@ proxies:
     type: "wireguard"
     server: "ua1.vpnjantit.com"
     port: 1025
-    ip: "192.168.6.252"
-    private-key: "8N0sksRZzgOYNv+2tqsSshThZCfqbcZBxbla0D1qalY="
+    ip: "192.168.6.114"
+    private-key: "gCObwaIo3Z+Lgdq0DF5xoDxL8JOCbhmPJ6+P2oU7t10="
     public-key: "7AZOcCZW0S7MKdR8YRRe39ZQMf/qaeilygp3WxugnBs="
     allowed-ips:
       - "0.0.0.0/0"
@@ -1337,9 +1319,8 @@ proxies:
     type: "wireguard"
     server: "uk.vpnjantit.com"
     port: 1024
-    dialer-proxy: Cloudflare WARP
-    ip: "192.168.6.213"
-    private-key: "qNG+ECGIWjlRJ1q3rnWXzdWE6kZdbDMlmO7NUM0zgUg="
+    ip: "192.168.6.94"
+    private-key: "0KkPtDDTZqS1KEY60V5V8wEG95by5nzAQNzLVTMbwlU="
     public-key: "zwBItQRGuJze84z4Gv/27O/Xq4CIA0BBCRLWiEXnwC4="
     allowed-ips:
       - "0.0.0.0/0"
@@ -1366,8 +1347,8 @@ proxies:
     type: "wireguard"
     server: "usa1.vpnjantit.com"
     port: 1024
-    ip: "192.168.6.42"
-    private-key: "mF1KdJm89dVhdMxUJEn/j8wVO5bEUlEMIMNVS2wF3Hc="
+    ip: "192.168.6.163"
+    private-key: "oCJY3Gvo5Y7PSqcvrW0TVANSnndMxOLeN6LqZP7EDkQ="
     public-key: "ycqlMDMLhJNKjT+cVThGo1COfwIplHQhBS6ptH2BmQw="
     allowed-ips:
       - "0.0.0.0/0"
@@ -1394,8 +1375,8 @@ proxies:
     type: "wireguard"
     server: "vn1.vpnjantit.com"
     port: 51280
-    ip: "192.168.6.253"
-    private-key: "MMSiadT6e0NsooReNurP9ly1HrsnW5gbLdKfNncDL1o="
+    ip: "192.168.6.235"
+    private-key: "aJOsKu/c81gmPFA8hxenemStZWDAM5TDaNZu+yT1Dls="
     public-key: "9Bs0Rz+4m3MATJnEMIEPBt8jYjjbW5/WN4/aBBBo0xU="
     allowed-ips:
       - "0.0.0.0/0"
