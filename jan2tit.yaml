@@ -31,6 +31,7 @@ proxies:
     type: "wireguard"
     server: "ar1.vpnjantit.com"
     port: 1024
+    dialer-proxy: Cloudflare WARP
     ip: "192.168.6.203"
     private-key: "kJ0v1o1Z6DFgwdGbb3j5hqRvPvtHToHDptacDHOrSEo="
     public-key: "iXn11e1s79Icx67JvL2TVHHIlYYJ4nL8aZL/PnaVEzs="
@@ -72,6 +73,7 @@ proxies:
     persistent-keepalive: 25
     mtu: 1420
     udp: true
+    dialer-proxy: Cloudflare WARP
     amnezia-wg-option:
       jc: 4
       jmin: 35
@@ -227,6 +229,7 @@ proxies:
     type: "wireguard"
     server: "cz2.vpnjantit.com"
     port: 1024
+    dialer-proxy: Cloudflare WARP
     ip: "192.168.6.121"
     private-key: "4OxIV+b8M9qh/K2NPbyaE7ek2jDOe7XmdmytP3YUXU8="
     public-key: "aMMk1dyubcXvxyypF6o4LKUkw2b1QyY6lMEC8jTi4lQ="
@@ -703,6 +706,7 @@ proxies:
     type: "wireguard"
     server: "kr2.vpnjantit.com"
     port: 1024
+    dialer-proxy: Cloudflare WARP
     ip: "192.168.6.41"
     private-key: "MDAe1dUrXMUMvQVBKtMp88P/h89mDTjJvvZesdmwHG8="
     public-key: "asC7OwtChumH+HM/pt5gOpIKn2vtAj+vuwP3/QW4yg4="
@@ -815,6 +819,7 @@ proxies:
     type: "wireguard"
     server: "md1.vpnjantit.com"
     port: 1024
+    dialer-proxy: Cloudflare WARP
     ip: "192.168.6.84"
     private-key: "cOPtPIXBDbOHCN6aXjKpBc9Ly5ySjur4zH8B7rmF9m0="
     public-key: "3ynxUwnrow7W66ijf+bsip4bvQxI9lfC0h/S5fJCrgs="
@@ -871,6 +876,7 @@ proxies:
     type: "wireguard"
     server: "my2.vpnjantit.com"
     port: 1024
+    dialer-proxy: Cloudflare WARP
     ip: "192.168.6.253"
     private-key: "WLdeCP1DIWJWlXR2GgQjsdt0A7DaOM0I2F5bVcEBvXY="
     public-key: "+LKYIhY0kvGDJYb48sS5t7LaupZdftFA9ZvXO/0FUGA="
@@ -899,6 +905,7 @@ proxies:
     type: "wireguard"
     server: "nl1.vpnjantit.com"
     port: 1024
+    dialer-proxy: Cloudflare WARP
     ip: "192.168.6.134"
     private-key: "qKOfC/y2mNHkue/hC/PWZkPLoyM3Eg8T6YuXa/Eny0E="
     public-key: "yjd8Ix+3ostgtoVuKb29BGhZClXL24dWR4CKeLXg6WA="
@@ -927,6 +934,7 @@ proxies:
     type: "wireguard"
     server: "ph5.vpnjantit.com"
     port: 1024
+    dialer-proxy: Cloudflare WARP
     ip: "192.168.6.232"
     private-key: "mNQkQqyOuNVaVD3aXPpX6igo1O8o3B6oRq8C4y1NAHk="
     public-key: "fWXYUE8jRT8+C2yWHHLb3Nhc4ywOWKfKE/98UaDyWlY="
@@ -1051,6 +1059,7 @@ proxies:
     remote-dns-resolve: true
     persistent-keepalive: 25
     mtu: 1420
+    dialer-proxy: Cloudflare WARP
     udp: true
     amnezia-wg-option:
       jc: 4
@@ -1123,6 +1132,7 @@ proxies:
     type: "wireguard"
     server: "sg1.vpnjantit.com"
     port: 1024
+    dialer-proxy: Cloudflare WARP
     ip: "192.168.6.41"
     private-key: "oHYkg5aMOhPCxIWP8KWkbeEytNmKTisQ/f8mLAoaXFA="
     public-key: "VzT2lFfjaWbn+zLzYgTLve0VjuZY0cQhG0fKLkLkeHA="
@@ -1163,6 +1173,7 @@ proxies:
     remote-dns-resolve: true
     persistent-keepalive: 25
     mtu: 1420
+    dialer-proxy: Cloudflare WARP
     udp: true
     amnezia-wg-option:
       jc: 4
@@ -1319,6 +1330,7 @@ proxies:
     type: "wireguard"
     server: "uk.vpnjantit.com"
     port: 1024
+    dialer-proxy: Cloudflare WARP
     ip: "192.168.6.94"
     private-key: "0KkPtDDTZqS1KEY60V5V8wEG95by5nzAQNzLVTMbwlU="
     public-key: "zwBItQRGuJze84z4Gv/27O/Xq4CIA0BBCRLWiEXnwC4="
@@ -1347,6 +1359,7 @@ proxies:
     type: "wireguard"
     server: "usa1.vpnjantit.com"
     port: 1024
+    dialer-proxy: Cloudflare WARP
     ip: "192.168.6.163"
     private-key: "oCJY3Gvo5Y7PSqcvrW0TVANSnndMxOLeN6LqZP7EDkQ="
     public-key: "ycqlMDMLhJNKjT+cVThGo1COfwIplHQhBS6ptH2BmQw="
