@@ -1088,6 +1088,7 @@ proxies:
     remote-dns-resolve: true
     persistent-keepalive: 25
     mtu: 1420
+    dialer-proxy: Cloudflare WARP
     udp: true
     amnezia-wg-option:
       jc: 4
@@ -1104,6 +1105,7 @@ proxies:
     type: "wireguard"
     server: "se2.vpnjantit.com"
     port: 1024
+    dialer-proxy: Cloudflare WARP
     ip: "192.168.6.101"
     private-key: "AHpHmCILQKTE9YKY541yzPof16+mOCYVxXk4FKRhhHw="
     public-key: "WHDJ0JEVhQAzzzyEYZ7igs1MW2ypjwJ7YmjbEdjutiY="
