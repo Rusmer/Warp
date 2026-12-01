@@ -566,6 +566,7 @@ proxies:
     type: "wireguard"
     server: "ie1.vpnjantit.com"
     port: 1024
+    dialer-proxy: Cloudflare WARP
     ip: "192.168.6.207"
     private-key: "0P8TnVNpFpXoSSId3UHizIa217jy4Rb7hiKtukEdi1M="
     public-key: "20uxfqUf9yt1EbFCO2Dj/xIpAaM4Oo9p1sUaavcTcnk="
@@ -594,6 +595,7 @@ proxies:
     type: "wireguard"
     server: "in1.vpnjantit.com"
     port: 1024
+    dialer-proxy: Cloudflare WARP
     ip: "192.168.6.112"
     private-key: "ENpOifPGi1ED9B90QcxJ8/QecWGBgLALBJcLsTGwiWg="
     public-key: "k25I54gmB5jvQwRjYhl7qmAowsOi9rM0+LploK2CH1Y="
@@ -1193,6 +1195,7 @@ proxies:
     server: "sp1.vpnjantit.com"
     port: 1024
     ip: "192.168.6.77"
+    dialer-proxy: Cloudflare WARP
     private-key: "sNCNxy+MOEndEw8zTLbAbCIOiZjIK6d5EL06hUyVD00="
     public-key: "JxM7PXd9enrItE6G/TxwSSu+PbUDI90MeTF9+Thkoj8="
     allowed-ips:
