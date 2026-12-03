@@ -1078,15 +1078,15 @@ proxies:
     type: "wireguard"
     server: "se1.vpnjantit.com"
     port: 1024
-    ip: "192.168.6.171"
-    private-key: "EMnux9CZteYVGI/PEXEJOEmzXwc/osV56uN8T1FlAlw="
+    ip: "192.168.6.39"
+    private-key: "EP5GbcuDpmG9wBBKgUi4j+hou+YbHtr/DNj8OpOx9GQ="
     public-key: "MTgdWRt9dr+4YT6DSl0Z6+YBdY0S3nbKoLSSw5uGahs="
     allowed-ips:
       - "0.0.0.0/0"
       - "::/0"
     dns:
       - "1.1.1.1"
-      - "8.8.8.8"
+      - "1.0.0.1"
     remote-dns-resolve: true
     persistent-keepalive: 25
     mtu: 1420
