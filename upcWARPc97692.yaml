@@ -1,8 +1,8 @@
 # === BEGIN AMNEZIA ANCHORS (auto-generated from settings/amnezia.yaml — do not edit) ===
 amnezia-common: &amnezia-common
-  jc: 4
-  jmin: 40
-  jmax: 70
+  jc: 6
+  jmin: 10
+  jmax: 50
   s1: 0
   s2: 0
   h1: 1
@@ -20,10 +20,10 @@ i2-alt3: &i2-alt3 <b 0x5349502f322e302031303020547279696e670d0a5669613a205349502
 warp-common: &warp-common
   type: wireguard
   ip: 172.16.0.2
-  ipv6: 2606:4700:110:826a:9ccc:580d:dceb:fa84
-  private-key: OBnT5148STRi6wQ0dwjFgyz4WRF9kH1/4RdSrweTKE8=
+  ipv6: 2606:4700:110:8ffb:80d9:9687:65a6:f45f
+  private-key: YJMnXEkDRX2BEhT2lfgXWYJxilxIQ4hE/uvkCcFDVX8=
   public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved: [136, 42, 179]
+  reserved: [145, 57, 92]
   allowed-ips: ['0.0.0.0/0', '::/0']
   udp: true
   mtu: 1280
@@ -36,10 +36,10 @@ warp-common: &warp-common
 warp-masque: &warp-masque
   type: masque
   sni: 4pda.to
-  private-key: MHcCAQEEIBBiEsCtONWn5ywx/V0YwNK2+5hgS1BzoMVFyJlO1juWoAoGCCqGSM49AwEHoUQDQgAEXe8EZqH2/9EtshLWKlAQ2ObrExA0TDLCdX4Kcuz04dmp+Qo4XjiGOeBLFtDImRP+yG2MTzpS/5KtaORy/oHTtg==
+  private-key: MHcCAQEEIEGGfiSWZNfX83nJ0opRj8X6KsS89l48J1csQqb4TScFoAoGCCqGSM49AwEHoUQDQgAEqL+ekD+Y1VPA6BeeX7nt1elEx3aRL5yEy/pojDLU9O0wUl5D2PXlpBNhe8YQcRngowd2tYd8lfzZiH8CYide+Q==
   public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
   ip: 172.16.0.2
-  ipv6: 2606:4700:110:8651:e2e9:f640:4973:12bb
+  ipv6: 2606:4700:110:8231:cbbc:d57a:7b12:d9ce
   udp: true
   remote-dns-resolve: true
   dns: [1.1.1.1, 1.0.0.1, 2606:4700:4700::1111, 2606:4700:4700::1001]
@@ -63,83 +63,83 @@ proxies:
   # ── geo-endpoint ──
   - name: "[🌍] 🇳🇱 Нидерланды"
     <<: *warp-common
-    server: nl.tribukvy.ltd
+    server: nl.llimonix.pw
     port: 4500
   - name: "[🌍 MQ] 🇳🇱 Нидерланды"
     <<: *warp-masque
-    server: nl.tribukvy.ltd
+    server: nl.llimonix.pw
     port: 443
   - name: "[🌍] 🇵🇱 Польша"
     <<: *warp-common
-    server: pl.tribukvy.ltd
+    server: pl.llimonix.pw
     port: 4500
   - name: "[🌍 MQ] 🇵🇱 Польша"
     <<: *warp-masque
-    server: pl.tribukvy.ltd
+    server: pl.llimonix.pw
     port: 443
   - name: "[🌍] 🇷🇺 Россия"
     <<: *warp-common
-    server: ru0.tribukvy.ltd
+    server: ru0.llimonix.pw
     port: 4500
   - name: "[🌍 MQ] 🇷🇺 Россия"
     <<: *warp-masque
-    server: ru0.tribukvy.ltd
+    server: ru0.llimonix.pw
     port: 443
   - name: "[🌍] 🇫🇮 Финляндия"
     <<: *warp-common
-    server: fi.tribukvy.ltd
+    server: fi.llimonix.pw
     port: 4500
   - name: "[🌍 MQ] 🇫🇮 Финляндия"
     <<: *warp-masque
-    server: fi.tribukvy.ltd
+    server: fi.llimonix.pw
     port: 443
   - name: "[🌍] 🇩🇪 Германия"
     <<: *warp-common
-    server: de.tribukvy.ltd
+    server: de.llimonix.pw
     port: 4500
   - name: "[🌍 MQ] 🇩🇪 Германия"
     <<: *warp-masque
-    server: de.tribukvy.ltd
+    server: de.llimonix.pw
     port: 443
   - name: "[🌍] 🇱🇻 Латвия"
     <<: *warp-common
-    server: lv.tribukvy.ltd
+    server: lv.llimonix.pw
     port: 4500
   - name: "[🌍 MQ] 🇱🇻 Латвия"
     <<: *warp-masque
-    server: lv.tribukvy.ltd
+    server: lv.llimonix.pw
     port: 443
   - name: "[🌍] 🇪🇪 Эстония"
     <<: *warp-common
-    server: ee.tribukvy.ltd
+    server: ee.llimonix.pw
     port: 4500
   - name: "[🌍 MQ] 🇪🇪 Эстония"
     <<: *warp-masque
-    server: ee.tribukvy.ltd
+    server: ee.llimonix.pw
     port: 443
   - name: "[🌍] TEL 🇵🇱 Польша"
     <<: *warp-common
-    server: tel.pl.tribukvy.ltd
+    server: tel.pl.llimonix.pw
     port: 4500
   - name: "[🌍 MQ] TEL 🇵🇱 Польша"
     <<: *warp-masque
-    server: tel.pl.tribukvy.ltd
+    server: tel.pl.llimonix.pw
     port: 443
   - name: "[🌍] TEL 🇫🇮 Финляндия"
     <<: *warp-common
-    server: tel.fi.tribukvy.ltd
+    server: tel.fi.llimonix.pw
     port: 4500
   - name: "[🌍 MQ] TEL 🇫🇮 Финляндия"
     <<: *warp-masque
-    server: tel.fi.tribukvy.ltd
+    server: tel.fi.llimonix.pw
     port: 443
   - name: "[🌍] TEL 🇩🇪 Германия"
     <<: *warp-common
-    server: tel.de.tribukvy.ltd
+    server: tel.de.llimonix.pw
     port: 4500
   - name: "[🌍 MQ] TEL 🇩🇪 Германия"
     <<: *warp-masque
-    server: tel.de.tribukvy.ltd
+    server: tel.de.llimonix.pw
     port: 443
   # ── origin-endpoint ──
   - name: "[⭐] engage.cloudflareclient.com:4500"
@@ -732,19 +732,10 @@ proxies:
     server: 162.159.198.2
     port: 443
   - name: "[🎭] WARP-MASQUE H2"
-    dns:
-      - "1.1.1.1"
-      - "1.0.0.1"
-    ip: "172.16.0.2"
-    network: "h2"
+    <<: *warp-masque
+    server: 162.159.198.2
     port: 443
-    private-key: "MHcCAQEEIJZFTV/3AhxEZ8WQK8Lm53Zxyrt67UafDuo2Uu9QYsncoAoGCCqGSM49AwEHoUQDQgAE57kaS6t3BrM1e4ydKz43ZeZK7uVAaL1rv1m8+MbIwiJBrUdcGSWGD5AF21Bb/FIKQBl8pDexxyaVmU+gIvN6lg=="
-    public-key: "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w=="
-    remote-dns-resolve: true
-    server: "162.159.199.72"
-    sni: "icloud.com"
-    type: "masque"
-    udp: true
+    network: h2
 
 # === BEGIN RULE-PROVIDERS (auto-generated from settings/rule-providers.json — do not edit) ===
 rule-providers:
@@ -752,12 +743,6 @@ rule-providers:
     type: http
     behavior: classical
     url: https://raw.githubusercontent.com/codelabhq/clash-warp-config/main/ruleset/twitter.yaml
-    path: ./ruleset/twitter.yaml
-    interval: *default-interval
-  geforcenow:
-    type: http
-    behavior: classical
-    url: https://raw.githubusercontent.com/Rusmer/clash-warp-config/refs/heads/main/ruleset/geforcenow.yaml
     path: ./ruleset/twitter.yaml
     interval: *default-interval
   meta:
@@ -848,7 +833,7 @@ rule-providers:
   games:
     type: http
     behavior: classical
-    url: https://raw.githubusercontent.com/Rusmer/clash-warp-config/refs/heads/main/ruleset/games.yaml
+    url: https://raw.githubusercontent.com/codelabhq/clash-warp-config/main/ruleset/games.yaml
     path: ./ruleset/games.yaml
     interval: *default-interval
   Steam:
@@ -1138,6 +1123,5 @@ rules:
 
   # === ВСЁ ОСТАЛЬНОЕ ===
   - AND,((NETWORK,udp),(RULE-SET,discord-ip)),Discord
-  - RULE-SET,geforcenow,DIRECT
   - MATCH,Все остальное
 # === END RULES ===
