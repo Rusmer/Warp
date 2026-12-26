@@ -17,8 +17,8 @@ proxies:
     mtu: 1420
     udp: true
     amnezia-wg-option:
-      jc: 4
-      jmin: 35
+      jc: 8
+      jmin: 25
       jmax: 95
       s1: 0
       s2: 0
@@ -26,7 +26,7 @@ proxies:
       h2: 2
       h3: 3
       h4: 4
-      i1: "<b 0xcc00000001013b000040578b88c056d6e1b6d5b5da67ae9d459755417e9f016054cfe40652c0eb1e7ad4c255da><r 53>"
+      i1: "<b 0xce000000010100000040560c884973aae705458ccf69eb3a3cc2bdd6cf8bb2c67041206911838d072d03d17a><r 53>"
   - name: "[🌏] 🇫🇮 Финляндия 2"
     type: "wireguard"
     server: "fi2.vpnjantit.com"
@@ -45,8 +45,8 @@ proxies:
     mtu: 1420
     udp: true
     amnezia-wg-option:
-      jc: 4
-      jmin: 35
+      jc: 8
+      jmin: 25
       jmax: 95
       s1: 0
       s2: 0
@@ -54,7 +54,7 @@ proxies:
       h2: 2
       h3: 3
       h4: 4
-      i1: "<b 0xcc00000001013b000040578b88c056d6e1b6d5b5da67ae9d459755417e9f016054cfe40652c0eb1e7ad4c255da><r 53>"
+      i1: "<b 0xcd0000000101c100004054181902cd1404a8fa243be49b992dbb783600d676bb5d6a3b03b0bb5dcd1f37><r 53>"
   - name: "[🌏] 🇫🇷 Франция"
     type: "wireguard"
     server: "fr2.vpnjantit.com"
@@ -73,8 +73,8 @@ proxies:
     mtu: 1420
     udp: true
     amnezia-wg-option:
-      jc: 4
-      jmin: 35
+      jc: 8
+      jmin: 25
       jmax: 95
       s1: 0
       s2: 0
@@ -82,7 +82,7 @@ proxies:
       h2: 2
       h3: 3
       h4: 4
-      i1: "<b 0xcc00000001013b000040578b88c056d6e1b6d5b5da67ae9d459755417e9f016054cfe40652c0eb1e7ad4c255da><r 53>"
+      i1: "<b 0xcf00000001014f00004053a93c52b8ac601a6119f6d07a50494c2fd50f3f90789583e3ffe7b05e67c3><r 53>"
   - name: "[🌏] 🇩🇪 Германия"
     type: "wireguard"
     server: "gr1.vpnjantit.com"
@@ -101,8 +101,8 @@ proxies:
     mtu: 1420
     udp: true
     amnezia-wg-option:
-      jc: 4
-      jmin: 35
+      jc: 8
+      jmin: 25
       jmax: 95
       s1: 0
       s2: 0
@@ -110,7 +110,7 @@ proxies:
       h2: 2
       h3: 3
       h4: 4
-      i1: "<b 0xcc00000001013b000040578b88c056d6e1b6d5b5da67ae9d459755417e9f016054cfe40652c0eb1e7ad4c255da><r 53>"
+      i1: "<b 0xc9000000010155000040538902651faef05603a08df23b300e9068d416de83326f7583ad41b4f7ed71><r 53>"
   - name: "[🌏] 🇳🇱 Нидерланды"
     type: "wireguard"
     server: "nl1.vpnjantit.com"
@@ -129,8 +129,8 @@ proxies:
     mtu: 1420
     udp: true
     amnezia-wg-option:
-      jc: 4
-      jmin: 35
+      jc: 8
+      jmin: 25
       jmax: 95
       s1: 0
       s2: 0
@@ -138,7 +138,7 @@ proxies:
       h2: 2
       h3: 3
       h4: 4
-      i1: "<b 0xcc00000001013b000040578b88c056d6e1b6d5b5da67ae9d459755417e9f016054cfe40652c0eb1e7ad4c255da><r 53>"
+      i1: "<b 0xc20000000101da00004057ede2e0b57d3cdcd182e116a1df1b858bf0db923839563212c387c49dbc520b249019><r 53>"
   - name: "[🌏] 🇸🇪 Швеция"
     type: "wireguard"
     server: "se1.vpnjantit.com"
@@ -157,8 +157,8 @@ proxies:
     mtu: 1420
     udp: true
     amnezia-wg-option:
-      jc: 4
-      jmin: 35
+      jc: 8
+      jmin: 25
       jmax: 95
       s1: 0
       s2: 0
@@ -166,4 +166,4 @@ proxies:
       h2: 2
       h3: 3
       h4: 4
-      i1: "<b 0xcc00000001013b000040578b88c056d6e1b6d5b5da67ae9d459755417e9f016054cfe40652c0eb1e7ad4c255da><r 53>"
+      i1: "<b 0xcd0000000101390000405b3abf0c6ff46ac057adc7062c89ce3498f0fa68722adc65164b878eebe7ab7f0fa2881758dcc4><r 53>"
