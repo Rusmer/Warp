@@ -1,0 +1,169 @@
+proxies:
+  - name: "[🌏] 🇫🇮 Финляндия"
+    type: "wireguard"
+    server: "fi1.vpnjantit.com"
+    port: 1024
+    ip: "192.168.6.149"
+    private-key: "sMXXRaSsIaXQ15vRxbeylwrrcze69ALx3PvW6hKL3nU="
+    public-key: "sF1tjG806mVtK8/56oE5lo66ewXiIIMSiLLC9Kg7D3w="
+    allowed-ips:
+      - "0.0.0.0/0"
+      - "::/0"
+    dns:
+      - "1.1.1.1"
+      - "8.8.8.8"
+    remote-dns-resolve: true
+    persistent-keepalive: 25
+    mtu: 1420
+    udp: true
+    amnezia-wg-option:
+      jc: 4
+      jmin: 35
+      jmax: 95
+      s1: 0
+      s2: 0
+      h1: 1
+      h2: 2
+      h3: 3
+      h4: 4
+      i1: "<b 0xcc00000001013b000040578b88c056d6e1b6d5b5da67ae9d459755417e9f016054cfe40652c0eb1e7ad4c255da><r 53>"
+  - name: "[🌏] 🇫🇮 Финляндия 2"
+    type: "wireguard"
+    server: "fi2.vpnjantit.com"
+    port: 1024
+    ip: "192.168.6.218"
+    private-key: "eEg4syF33ksXYXigaZCa5b45AcZkkYktHK8YX70gykY="
+    public-key: "rhCdRqMu8xO/Wyb8OeGltY+wqAvbAWh9hUkmy7nQzQs="
+    allowed-ips:
+      - "0.0.0.0/0"
+      - "::/0"
+    dns:
+      - "1.1.1.1"
+      - "8.8.8.8"
+    remote-dns-resolve: true
+    persistent-keepalive: 25
+    mtu: 1420
+    udp: true
+    amnezia-wg-option:
+      jc: 4
+      jmin: 35
+      jmax: 95
+      s1: 0
+      s2: 0
+      h1: 1
+      h2: 2
+      h3: 3
+      h4: 4
+      i1: "<b 0xcc00000001013b000040578b88c056d6e1b6d5b5da67ae9d459755417e9f016054cfe40652c0eb1e7ad4c255da><r 53>"
+  - name: "[🌏] 🇫🇷 Франция"
+    type: "wireguard"
+    server: "fr2.vpnjantit.com"
+    port: 1024
+    ip: "192.168.6.185"
+    private-key: "cAbf74cl32gw2sD+jDxx1g5T3ErsUaAJOjMvChCrGl0="
+    public-key: "kLuU/O6KjwhB3BCfu44yQ6pwabMU/1rGTZi2iC6n8TE="
+    allowed-ips:
+      - "0.0.0.0/0"
+      - "::/0"
+    dns:
+      - "1.1.1.1"
+      - "8.8.8.8"
+    remote-dns-resolve: true
+    persistent-keepalive: 25
+    mtu: 1420
+    udp: true
+    amnezia-wg-option:
+      jc: 4
+      jmin: 35
+      jmax: 95
+      s1: 0
+      s2: 0
+      h1: 1
+      h2: 2
+      h3: 3
+      h4: 4
+      i1: "<b 0xcc00000001013b000040578b88c056d6e1b6d5b5da67ae9d459755417e9f016054cfe40652c0eb1e7ad4c255da><r 53>"
+  - name: "[🌏] 🇩🇪 Германия"
+    type: "wireguard"
+    server: "gr1.vpnjantit.com"
+    port: 1024
+    ip: "192.168.6.50"
+    private-key: "OE79hR5HVez9l1I3OT7PASwEnsKyWHNjl48WvNL9ZUQ="
+    public-key: "njXho7lcYc5Q4InilDYn+pzpDSD/zY0BeaBa64zDIWo="
+    allowed-ips:
+      - "0.0.0.0/0"
+      - "::/0"
+    dns:
+      - "1.1.1.1"
+      - "8.8.8.8"
+    remote-dns-resolve: true
+    persistent-keepalive: 25
+    mtu: 1420
+    udp: true
+    amnezia-wg-option:
+      jc: 4
+      jmin: 35
+      jmax: 95
+      s1: 0
+      s2: 0
+      h1: 1
+      h2: 2
+      h3: 3
+      h4: 4
+      i1: "<b 0xcc00000001013b000040578b88c056d6e1b6d5b5da67ae9d459755417e9f016054cfe40652c0eb1e7ad4c255da><r 53>"
+  - name: "[🌏] 🇳🇱 Нидерланды"
+    type: "wireguard"
+    server: "nl1.vpnjantit.com"
+    port: 1024
+    ip: "192.168.6.159"
+    private-key: "AGEB/epvhcaeupcgU7NeYg069uyocLeH0lwbfV6MmGg="
+    public-key: "yjd8Ix+3ostgtoVuKb29BGhZClXL24dWR4CKeLXg6WA="
+    allowed-ips:
+      - "0.0.0.0/0"
+      - "::/0"
+    dns:
+      - "1.1.1.1"
+      - "8.8.8.8"
+    remote-dns-resolve: true
+    persistent-keepalive: 25
+    mtu: 1420
+    udp: true
+    amnezia-wg-option:
+      jc: 4
+      jmin: 35
+      jmax: 95
+      s1: 0
+      s2: 0
+      h1: 1
+      h2: 2
+      h3: 3
+      h4: 4
+      i1: "<b 0xcc00000001013b000040578b88c056d6e1b6d5b5da67ae9d459755417e9f016054cfe40652c0eb1e7ad4c255da><r 53>"
+  - name: "[🌏] 🇸🇪 Швеция"
+    type: "wireguard"
+    server: "se1.vpnjantit.com"
+    port: 1024
+    ip: "192.168.6.236"
+    private-key: "mN4SqUh9814Ff8csX+m+/JIZ0QzK4FceD5ij6uBQ7Hk="
+    public-key: "MTgdWRt9dr+4YT6DSl0Z6+YBdY0S3nbKoLSSw5uGahs="
+    allowed-ips:
+      - "0.0.0.0/0"
+      - "::/0"
+    dns:
+      - "1.1.1.1"
+      - "8.8.8.8"
+    remote-dns-resolve: true
+    persistent-keepalive: 25
+    mtu: 1420
+    udp: true
+    amnezia-wg-option:
+      jc: 4
+      jmin: 35
+      jmax: 95
+      s1: 0
+      s2: 0
+      h1: 1
+      h2: 2
+      h3: 3
+      h4: 4
+      i1: "<b 0xcc00000001013b000040578b88c056d6e1b6d5b5da67ae9d459755417e9f016054cfe40652c0eb1e7ad4c255da><r 53>"
