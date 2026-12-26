@@ -11,10 +11,10 @@ proxies:
       - "::/0"
     dns:
       - "1.1.1.1"
-      - "8.8.8.8"
+      - "1.0.0.1"
     remote-dns-resolve: true
-    persistent-keepalive: 25
-    mtu: 1420
+ #   persistent-keepalive: 25
+    mtu: 1380
     udp: true
     amnezia-wg-option:
       jc: 8
@@ -39,10 +39,10 @@ proxies:
       - "::/0"
     dns:
       - "1.1.1.1"
-      - "8.8.8.8"
+      - "1.0.0.1"
     remote-dns-resolve: true
-    persistent-keepalive: 25
-    mtu: 1420
+ #   persistent-keepalive: 25
+    mtu: 1380
     udp: true
     amnezia-wg-option:
       jc: 8
@@ -95,10 +95,10 @@ proxies:
       - "::/0"
     dns:
       - "1.1.1.1"
-      - "8.8.8.8"
+      - "1.0.0.1"
     remote-dns-resolve: true
-    persistent-keepalive: 25
-    mtu: 1420
+ #   persistent-keepalive: 25
+    mtu: 1380
     udp: true
     amnezia-wg-option:
       jc: 8
@@ -123,10 +123,10 @@ proxies:
       - "::/0"
     dns:
       - "1.1.1.1"
-      - "8.8.8.8"
+      - "1.0.0.1"
     remote-dns-resolve: true
-    persistent-keepalive: 25
-    mtu: 1420
+ #   persistent-keepalive: 25
+    mtu: 1380
     udp: true
     amnezia-wg-option:
       jc: 8
@@ -151,10 +151,10 @@ proxies:
       - "::/0"
     dns:
       - "1.1.1.1"
-      - "8.8.8.8"
+      - "1.0.0.1"
     remote-dns-resolve: true
-    persistent-keepalive: 25
-    mtu: 1420
+ #   persistent-keepalive: 25
+    mtu: 1380
     udp: true
     amnezia-wg-option:
       jc: 8
